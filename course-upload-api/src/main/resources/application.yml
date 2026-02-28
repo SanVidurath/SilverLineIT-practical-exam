@@ -1,0 +1,47 @@
+spring:
+  application:
+    name: course-upload-api
+
+  # Database configuration
+  datasource:
+    url: jdbc:mysql://localhost:3306/course_upload_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: root
+    password: 1234
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  # JPA / Hibernate configuration
+  jpa:
+    hibernate:
+      # update: creates/updates tables automatically - suitable for development
+      ddl-auto: update
+    show-sql: true
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+
+  # Multipart file upload limits
+  servlet:
+    multipart:
+      max-file-size: 25MB
+      max-request-size: 25MB
+
+  security:
+    filter:
+      order: 10
+
+# Local directory where uploaded files will be stored
+file:
+  upload-dir: uploads
+
+server:
+  port: 8080
+
+# Swagger UI configuration
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /api-docs
+

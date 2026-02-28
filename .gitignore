@@ -1,0 +1,33 @@
+# ========================
+# Spring Boot / Maven
+# ========================
+course-upload-api/target/
+course-upload-api/.mvn/
+course-upload-api/*.iml
+course-upload-api/.idea/
+course-upload-api/uploads/
+
+# ========================
+# React / Node
+# ========================
+course-upload-ui/node_modules/
+course-upload-ui/dist/
+course-upload-ui/.vite/
+
+# ========================
+# IntelliJ
+# ========================
+.idea/
+*.iml
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Environment files
+# ========================
+*.env
+.env
